@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile APP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&family=Syne:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/opendyslexic@1.0.3/opendyslexic.min.css">
+    <link rel="stylesheet" href="cssfile.css">
+
+</head>
+<body>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <div class="header" id="mainHeader">
+            <h1 class="brand-name">AMAP Shopping Centre</h1>
+            <p class="tagline">Shopping made convientent</p>
+        </div>
+        <!-- SEARCH -->
+        <div class="search-container">
+
+            <div class="search-box">
+
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="text"
+                    id="menuSearch"
+                    placeholder="Search AMAP sections..."
+                    autocomplete="off"
+                >
+
+            </div>
+
+        </div>
+        <!-- Menu Grid -->
+        <div class="menu-grid" id="menuGrid">
+            <div class="menu-item initial-load" data-section="introduction">
+                <div class="menu-badge">DE</div>
+                <div class="menu-title">Deals</div>
+            </div>
+            <div class="menu-item initial-load" data-section="advertising">
+                <div class="menu-badge">AD</div>
+                <div class="menu-title">Advertising</div>
+            </div>
+            <div class="menu-item initial-load" data-section="services">
+                <div class="menu-badge">SP</div>
+                <div class="menu-title">Specials</div>
+            </div>
+            <div class="menu-item initial-load" data-section="gallery">
+                <div class="menu-badge">P</div>
+                <div class="menu-title">Parking</div>
+            </div>
+            <div class="menu-item initial-load" data-section="banks">
+                <div class="menu-badge">BA</div>
+                <div class="menu-title">Banks</div>
+            </div>
+            <div class="menu-item initial-load" data-section="centreinfo">
+                <div class="menu-badge">CI</div>
+                <div class="menu-title">Centre Info</div>
+            </div>
+            <div class="menu-item initial-load" data-section="food">
+                <div class="menu-badge">FO</div>
+                <div class="menu-title">Food</div>
+            </div>
+            <div class="menu-item initial-load" data-section="testimonials">
+                <div class="menu-badge">MP</div>
+                <div class="menu-title">Location</div>
+            </div>
+            <div class="menu-item initial-load" data-section="about">
+                <div class="menu-badge">AC</div>
+                <div class="menu-title">Accessibility</div>
+            </div>
+            <div class="menu-item initial-load" data-section="contact">
+                <div class="menu-badge">CT</div>
+                <div class="menu-title">Contact Support</div>
+            </div>
+        </div>
+
+        <!-- Content Sections -->
+        <div id="contentArea">
+            <!-- DEALS Section -->
+            <div class="content-section" id="introduction">
+                <div class="section-header-small">
+                    <div class="small-brand">
+                        <h3>AMAP Shopping Centre</h3>
+                        <p>Shopping made convientent</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+                
+                <!-- Hero Banner -->
+                <div class="intro-hero">
+                    <div class="intro-hero-content">
+                        <span class="intro-badge">Est. 2003</span>
+                        <h1 class="intro-headline">The best<br><span>DEALS </span>everyday</h1>
+                    </div>
+                    <div class="intro-hero-visual">
+                        <div class="intro-floating-card card-1">
+                            <span class="card-icon">💸</span>
+                            <span class="card-text">Cheap</span>
+                        </div>
+                        <div class="intro-floating-card card-2">
+                            <span class="card-icon">🎯</span>
+                            <span class="card-text">Constant</span>
+                        </div>
+                        <div class="intro-floating-card card-3">
+                            <span class="card-icon">🚀</span>
+                            <span class="card-text">Reliable</span>
+                        </div>
+                        <div class="intro-orb"></div>
+                    </div>
+                </div>
+
+                <!-- Metrics Strip -->
+                <div class="intro-metrics">
+                    <div class="metric-item">
+                        <span class="metric-value" data-target="50">0</span>
+                        <span class="metric-label">Deals Found</span>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric-item">
+                        <span class="metric-value" data-target="100">0</span>
+                        <span class="metric-suffix">%</span>
+                        <span class="metric-label">Saving you money</span>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric-item">
+                        <span class="metric-value" data-target="2">0</span>
+                        <span class="metric-label">Price matches</span>
+                    </div>
+                </div>
+
+                <!-- Deals -->
+                <div class="intro-values">
+                    <div class="value-card">
+                        <div class="value-number">01</div>
+                        <h3>Lunch Deals</h3>
+                        <p>Get a meal for only £3 or a premium hot meal for £5!</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-number">02</div>
+                        <h3>Grocery Deals</h3>
+                        <p>Get key grocery products for less less than 50% off when using our member card.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-number">03</div>
+                        <h3>Price matched products</h3>
+                        <p>Get products at the same price as other stores ensuring the AMAP quality for lower prices.</p>
+                    </div>
+                </div>
+
+</div>
+            <!-- Specials Section -->
+            <div class="content-section" id="services">
+                <div class="section-header-small">
+                    <div class="small-brand">
+                        <h3>AMAP Shopping Centre</h3>
+                        <p>Shopping made convientent</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+
+                <div class="section-header">
+                    <h2 class="section-title">Specials</h2>
+                    <p class="section-subtitle">Something you can only get here!</p>
+                </div>
+
+                <div class="tabs-container">
+                    <div class="tab-buttons">
+                        <button class="tab-btn active" onclick="switchTab(this, 'development')">Specials</button>
+                    </div>
+
+                    <div class="tab-content">
+                        <div class="tab-pane active" id="development">
+                            <div class="services-list">
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/ai-optimized-templates.jpg" alt="Toys-r-us">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Toys "R" us</h4>
+                                        <p>Make today special with toys provided to use from Toys "R" us</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/coding-screen.jpg" alt="Sale-logo">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>50% Off all clothes for Easter!</h4>
+                                        <p>Out dress your relatives this Easter with all clothes being 50% off!</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/ai-mobile-app.jpg" alt="Mobile Apps">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Mobile Devices plans</h4>
+                                        <p>Finance your next upgrade with phones form Apple, Samsung, Oppo and more!</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Parking Section -->
+            <div class="content-section" id="gallery">
+                <div class="section-header-small">
+                    <div class="small-brand">
+                        <h3>AMAP Shopping Centre</h3>
+                        <p>Shopping made convientent</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+
+                <div class="section-header">
+                    <h2 class="section-title">Parking</h2>
+                    <p class="section-subtitle">Register your vehicle here. It is £1 per hour. Pay at the station by the gate when you leave.</p>
+                </div>
+            <!-- Parking Form -->
+            <div class="parking-form-wrap">
+                <form id="parkingForm" class="parking-form">
+        
+                    <div class="form-row">
+                    <input type="text" id="licensePlate" placeholder="Enter License Plate" required>
+                    </div>
+
+                    <div class="form-row">
+                    <input type="number" id="parkingTime" placeholder="Hours to Park" min="1" required>
+                    </div>
+
+            <button type="submit" class="btn-submit">Confirm Parking</button>
+        </form>
+
+        <!-- Confirmation Message -->
+            <div id="confirmationMessage" class="confirmation-message"></div>
+        </div>
+</div>
+
+            <!-- MAP Section -->
+            <div class="content-section" id="testimonials">
+                <div class="section-header-small">
+                    <div class="small-brand">
+                        <h3>AMAP Shopping Centre</h3>
+                        <p>Shopping made convientent</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+
+                <div class="section-header">
+                    <h2 class="section-title">Location</h2>
+                    <p class="section-subtitle">Where you are!</p>
+                </div>
+                <div class="floor-map-launch">
+                    <button class="floor-map-btn" onclick="openMallMap()">
+                        See Mall Floor Map
+                    </button>
+                </div>
+                <!-- Map Container -->
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1980.123456789!2d-0.1276!3d51.5072!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48761b3333333333%3A0x1111111111111111!2sNottingham!5e0!3m2!1sen!2suk!4v123456789"
+                        width="100%"
+                        height="350"
+                        style="border:0; border-radius:20px;"
+                        allowfullscreen=""
+                        loading="lazy">
+                    </iframe>
+                </div>
+
+</div>
+
+            <!-- Acessibility Section -->
+            <div class="content-section" id="about">
+                <div class="section-header-small">
+                    <div class="small-brand">
+                        <h3>AMAP Shopping Centre</h3>
+                        <p>Shopping made convientent</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+
+                <div class="section-header">
+                    <h2 class="section-title">Acessibility</h2>
+                    <p class="section-subtitle">No-one forgotten!</p>
+                </div>
+                <!-- Accessibility Controls -->
+                <div class="accessibility-controls">
+                    <button class="access-btn" onclick="setDyslexicFont()">
+                        OpenDyslexic Font
+                    </button>
+
+                    <button class="access-btn" onclick="increaseFontSize()">
+                        A+
+                    </button>
+
+                    <button class="access-btn" onclick="decreaseFontSize()">
+                        A-
+                    </button>
+
+                    <button class="access-btn reset-btn" onclick="resetAccessibility()">
+                        Reset
+                    </button>
+                    <button class="access-btn narrator-btn" onclick="toggleNarrator()" id="narratorBtn">
+                        <span class="speaker-icon">
+                            <span class="speaker-body"></span>
+                            <span class="sound-wave wave1"></span>
+                            <span class="sound-wave wave2"></span>
+                            <span class="sound-wave wave3"></span>
+                        </span>
+
+                        <span class="narrator-text">Narrator Off</span>
+                    </button>
+                </div>
+
+</div>
+
+            <!-- Contact Section -->
+            <div class="content-section" id="contact">
+                <div class="section-header-small">
+                    <div class="small-brand">
+                        <h3>AMAP Shopping Centre</h3>
+                        <p>Shopping made convientent</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+
+                <div class="section-header">
+                    <h2 class="section-title">We are here to help!</h2>
+                    <p class="section-subtitle">We'll be there in a jiffy!</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message"></textarea>
+                        </div>
+                        <button class="submit-btn">Send Message</button>
+                    </div>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <p>AMAPSupport@AMAP.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-details">
+                                <h4>Phone</h4>
+                                <p>+44 7782 217839</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Banks Section -->
+            <div class="content-section" id="banks">
+                <div class="section-header-small">
+                    <div class="small-brand">
+                        <h3>AMAP Shopping Centre</h3>
+                        <p>Shopping made convientent</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+
+                <div class="section-header">
+                    <h2 class="section-title">Banks</h2>
+                    <p class="section-subtitle">Our partners in saving your money.</p>
+                </div>
+                <div class="floor-map-wrapper">
+                    <button class="floor-map-btn" onclick="openFloorMap('images/mall1.png')">
+                        View Bank location Map
+                    </button>
+                </div>
+                <!-- Bank Cards -->
+                <div class="banks-grid">
+
+                <div class="bank-card">
+                    <div class="bank-image">
+                        <img src="images/bank1.jpg" alt="AMAP Savings Bank">
+                    </div>
+
+                    <div class="bank-content">
+                        <span class="bank-tag">Trusted Partner</span>
+
+                        <h3>Llyods</h3>
+
+                        <p>
+                            Save smarter with flexible accounts, cashback rewards,
+                            and secure online banking designed for everyday shoppers.
+                        </p>
+
+                        <div class="bank-features">
+                            <span>💳 Cashback</span>
+                            <span>📱 Mobile Banking</span>
+                            <span>🔒 Secure</span>
+                        </div>
+                    </div>
+                </div>
+
+                    <div class="bank-card">
+                        <div class="bank-image">
+                            <img src="images/bank2.jpg" alt="Future Finance">
+                        </div>
+
+                        <div class="bank-content">
+                            <span class="bank-tag">Most Popular</span>
+
+                            <h3>Halifax</h3>
+
+                        <p>
+                            Affordable credit options and savings plans to help
+                            customers manage spending while shopping at AMAP.
+                        </p>
+
+                        <div class="bank-features">
+                            <span>🏦 Savings</span>
+                            <span>💰 Low Interest</span>
+                            <span>⚡ Fast Approval</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bank-card">
+                    <div class="bank-image">
+                        <img src="images/bank3.jpg" alt="Unity Credit">
+                    </div>
+
+                    <div class="bank-content">
+                        <span class="bank-tag">Community Choice</span>
+
+                        <h3>Barclays</h3>
+
+                    <p>
+                        Community-focused banking with financial support,
+                        budgeting tools, and customer-first service.
+                    </p>
+
+                    <div class="bank-features">
+                        <span>🤝 Support</span>
+                        <span>📊 Budget Tools</span>
+                        <span>🌍 Community</span>
+                    </div>
+                </div>
+                </div>
+
+            </div> <!-- end banks-grid -->
+        </div> <!-- end banks content-section -->
+            <!-- ADVERTISING SECTION -->
+            <div class="content-section" id="advertising">
+                <div class="section-header-small">
+                    <div class="small-brand">
+                        <h3>AMAP Shopping Centre</h3>
+                        <p>Shopping made convientent</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+
+                <div class="section-header">
+                    <h2 class="section-title">Advertising</h2>
+                    <p class="section-subtitle">A whole city is watching!</p>
+                </div>
+                <!-- Bank Cards -->
+            <div class="banks-grid">
+
+                <div class="bank-card">
+                    <div class="bank-image">
+                        <img src="images/blank1.jpg" alt="AMAP Savings Bank">
+                    </div>
+
+                    <div class="bank-content">
+                        <span class="bank-tag">Your company here!</span>
+
+                        <h3>Your company here</h3>
+
+                        <p>
+                           Get your company out with the help of AMAP
+                        </p>
+
+                        <div class="bank-features">
+                            <span>Lorem Ipsum</span>
+                            <span>Lorem Ipsum</span>
+                            <span>Lorem Ipsum</span>
+                        </div>
+                    </div>
+                </div>
+
+                    <div class="bank-card">
+                        <div class="bank-image">
+                            <img src="images/blank1.jpg" alt="Future Finance">
+                        </div>
+
+                        <div class="bank-content">
+                            <span class="bank-tag">Your company here!</span>
+
+                            <h3>Your company here</h3>
+
+                        <p>
+                            For reasonable prices £800 - £1200 per screen for two weeks! Contact us at AMAPSupport@AMAP.com
+                        </p>
+
+                        <div class="bank-features">
+                            <span>Lorem Ipsum</span>
+                            <span>Lorem Ipsum</span>
+                            <span>lorem ipsum</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bank-card">
+                    <div class="bank-image">
+                        <img src="images/blank1.jpg" alt="Unity Credit">
+                    </div>
+
+                    <div class="bank-content">
+                        <span class="bank-tag">Your company here!</span>
+
+                        <h3>Your company here</h3>
+
+                    <p>
+                        Or meet us at our help desks in person we are happy to work with you!
+                    </p>
+
+                    <div class="bank-features">
+                        <span>Lorem Ipsum</span>
+                        <span>Lorem Ipsum</span>
+                        <span>Lorem Ipsum</span>
+                    </div>
+                </div>
+            </div>
+
+        </div> 
+    </div> 
+            <!-- Centre info SECTION -->
+            <div class="content-section" id="centreinfo">
+                <div class="section-header-small">
+                    <div class="small-brand">
+                        <h3>AMAP Shopping Centre</h3>
+                        <p>Shopping made convientent</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+
+                <div class="section-header">
+                    <h2 class="section-title">AMAP</h2>
+                    <p class="section-subtitle">Nottinghams best Superstore!</p>
+                </div>
+                <!-- Bank Cards -->
+            <div class="banks-grid">
+
+                <div class="bank-card">
+                    <div class="bank-image">
+                        <img src="images/floor1.jpg" alt="AMAP Savings Bank">
+                    </div>
+
+                    <div class="bank-content">
+                        <span class="bank-tag">Ground Floor</span>
+
+                        <h3>Tech and Banks</h3>
+
+                        <p>
+                           Get an upgrade for your banking or technology!
+                        </p>
+
+                        <div class="bank-features">
+                            <span>Points of interest</span>
+                            <span>APPLE</span>
+                            <span>Halifax</span>
+                            <span>Lloyds Banks</span>
+                            <span>Mastercard</span>
+                            <span>Curry's PC world</span>
+                        </div>
+                        <div class="bank-actions">
+                            <button class="floor-map-btn" onclick="openFloorMap('images/mall1.png')">
+                                View Floor Map
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                    <div class="bank-card">
+                        <div class="bank-image">
+                            <img src="images/floor2.jpg" alt="Future Finance">
+                        </div>
+
+                        <div class="bank-content">
+                            <span class="bank-tag">Level 1</span>
+
+                            <h3>Clothing and Foodhall</h3>
+
+                        <p>
+                            Take a break with a new outfit to suit!
+                        </p>
+
+                        <div class="bank-features">
+                            <span>Points of interest</span>
+                            <span>Mcdonalds</span>
+                            <span>Prada</span>
+                            <span>Primark</span>
+                        </div>
+                        <div class="bank-actions">
+                            <button class="floor-map-btn" onclick="openFloorMap('images/mall2.png')">
+                                View Floor Map
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bank-card">
+                    <div class="bank-image">
+                        <img src="images/floor3.jpg" alt="Unity Credit">
+                    </div>
+
+                    <div class="bank-content">
+                        <span class="bank-tag">Level 2</span>
+
+                        <h3>Entertainment and School products</h3>
+
+                    <p>
+                        Get something for the young ones or enjoy our many activities
+                    </p>
+
+                    <div class="bank-features">
+                        <span>Points of interest</span>
+                        <span>Enterainer</span>
+                        <span>Toys 'R' us</span>
+                        <span>Hamleys</span>
+                        <span>Ice Ring</span>
+                        <span>Cinema</span>
+                    </div>
+                    <div class="bank-actions">
+                        <button class="floor-map-btn" onclick="openFloorMap('images/mall3.png')">
+                            View Floor Map
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div> 
+    </div> 
+
+            <!-- FOOD SECTION -->
+            <div class="content-section" id="food">
+                <div class="section-header-small">
+                    <div class="small-brand">
+                        <h3>AMAP Shopping Centre</h3>
+                        <p>Shopping made convientent</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+
+                <div class="section-header">
+                    <h2 class="section-title">Food</h2>
+                    <p class="section-subtitle">Take a break with a wide range of choices all at our food hall on floor 2!</p>
+                </div>
+            <div class="floor-map-wrapper">
+                <button class="floor-map-btn" onclick="openFloorMap('images/mall2.png')">
+                    View Food Hall Map
+                </button>
+            </div>
+                <!-- Bank Cards -->
+            <div class="banks-grid">
+
+                <div class="bank-card">
+                    <div class="bank-image">
+                        <img src="images/food1.jpg" alt="AMAP Savings Bank">
+                    </div>
+
+                    <div class="bank-content">
+
+                        <h3>Pubs</h3>
+
+                        <p>
+                           Get a drink and enjoy some hearty food with our select pubs.
+                        </p>
+
+                        <div class="bank-features">
+                            <span>Gourmet Burger Kitchen</span>
+                            <span>Greene King</span>
+                            <span>Weather spoons</span>
+                        </div>
+                    </div>
+                </div>
+
+                    <div class="bank-card">
+                        <div class="bank-image">
+                            <img src="images/food2.jpg" alt="Future Finance">
+                        </div>
+
+                        <div class="bank-content">
+
+                            <h3>Fast Food!</h3>
+
+                        <p>
+                            Get something quick cheap and convientent!
+                        </p>
+
+                        <div class="bank-features">
+                            <span>Mcdonalds</span>
+                            <span>Burger King</span>
+                            <span>Wendy's</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bank-card">
+                    <div class="bank-image">
+                        <img src="images/food3.jpg" alt="Unity Credit">
+                    </div>
+
+                    <div class="bank-content">
+
+                        <h3>Vegan and Vegetarian!</h3>
+
+                    <p>
+                        Enjoy our array of resturants that don't use animal products.
+                    </p>
+
+                    <div class="bank-features">
+                        <span>Mildred’s</span>
+                        <span>Purezza</span>
+                        <span>Tofu Vegan</span>
+                    </div>
+                </div>
+            </div>
+
+        </div> 
+    </div> 
+
+</div>
+        <!-- Footer -->
+        <footer class="footer" id="mainFooter">
+            <p>© 2026 AMAP Shopping Centre. Design by Sukhi Metta</a></p>
+        </footer>
+    </div>
+<script src="jsfile.js"></script>
+<div id="floorMapModal" class="floor-map-modal">
+    <div class="floor-map-content">
+        <button class="floor-map-close" onclick="closeFloorMap()">
+            ✕
+        </button>
+
+        <img id="floorMapImage" src="" alt="Floor Map">
+    </div>
+</div>
+<div id="mallMapModal" class="mall-map-modal">
+
+    <div class="mall-map-window">
+
+        <button class="floor-map-close" onclick="closeMallMap()">
+            ✕
+        </button>
+
+        <h3 class="mall-map-title">
+            AMAP Floor Maps
+        </h3>
+
+        <div class="floor-selector">
+
+            <button onclick="showFloor(1)" class="floor-select-btn active-floor" id="btn1">
+                Floor 1
+            </button>
+
+            <button onclick="showFloor(2)" class="floor-select-btn" id="btn2">
+                Floor 2
+            </button>
+
+            <button onclick="showFloor(3)" class="floor-select-btn" id="btn3">
+                Floor 3
+            </button>
+
+        </div>
+
+        <div class="floor-stack">
+
+            <img src="images/Mall1.png" id="floor1" class="floor-layer floor-active">
+
+            <img src="images/Mall2.png" id="floor2" class="floor-layer floor-middle">
+
+            <img src="images/Mall3.png" id="floor3" class="floor-layer floor-back">
+
+        </div>
+
+    </div>
+
+</div>
+</body>
+</html>
